@@ -1,0 +1,21 @@
+{
+  "name": "backend-absen",
+  "version": "2.0.0",
+  "description": "Backend absensi - Vercel Serverless Functions",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.110.0",
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "vercel": "^37.0.0"
+  }
+}
